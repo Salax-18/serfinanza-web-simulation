@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Serfinanza</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Noto+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body>
+
+    <!-- Navbar superior (azul) -->
+    <nav class="navbar navbar-expand-lg navbar-dark top-nav">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+
+            <!--  Barra de búsqueda a la izquierda -->
+            <form class="search-form d-flex align-items-center">
+                <div class="input-group">
+                    <input type="search" class="form-control search-input" placeholder="Buscar..." aria-label="Buscar">
+                    <button class="btn btn-search" type="submit">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </form>
+
+            <!--  Enlaces con puntos rojos a la derecha -->
+            <ul class="navbar-nav d-flex flex-row align-items-center mb-0">
+                <li class="nav-item d-flex align-items-center">
+                    <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/punto-rojo.png"
+                        alt="Decoración Serfinanza" class="puntos-rojos">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Somos Serfinanza</a>
+                </li>
+
+                <li class="nav-item d-flex align-items-center">
+                    <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/punto-rojo.png"
+                        alt="Decoración Serfinanza" class="puntos-rojos">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Relación con el
+                        inversionista</a>
+                </li>
+
+                <li class="nav-item d-flex align-items-center">
+                    <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/punto-rojo.png"
+                        alt="Decoración Serfinanza" class="puntos-rojos">
+                    <a class="nav-link small" href="#">Encuéntranos</a>
+                </li>
+
+                <li class="nav-item d-flex align-items-center">
+                    <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/punto-rojo.png"
+                        alt="Decoración Serfinanza" class="puntos-rojos">
+                    <a class="nav-link small" href="#">Contáctenos</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Navbar principal (blanco) -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container-fluid px-4"> <a class="navbar-brand" href="#"> <img src="img\logo-web.png"
+                    alt="Serfinanza" height="45"> </a> <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMain"> <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <div class="d-flex flex-column">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#"
+                                data-bs-toggle="dropdown">Personas</a> </li>
+                        <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#"
+                                data-bs-toggle="dropdown">Empresas</a> </li>
+                        <li class="nav-item"><a class="nav-link" href="#">Servicio al cliente</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Educación financiera</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Centro de soluciones de pago</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Promociones</a></li>
+                        <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#"
+                                data-bs-toggle="dropdown">
+                                <img src="img\logo-pse.png" alt="PSE" height="30">
+                                Botón PSE</a> </li></a>
+                    </ul>
+                    <div class="d-flex justify-content-end">
+                        <button class="btn btn-danger mt-3">Serfinanza Virtual</button>
+                    </div>
+                </div>
+            </div>
+    </nav>
+
+
+
+
+    <!-- 🔹 CARRUSEL PRINCIPAL -->
+    <section id="carruselPrincipal" class="my-4">
+        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="img/carruselImg1.webp" class="d-block w-100 carousel-img" alt="Slide 1">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/Img2Carrusel.webp" class="d-block w-100 carousel-img" alt="Slide 2">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/Img3Carrusel.webp" class="d-block w-100 carousel-img" alt="Slide 3">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\Img4Carrusel.webp" class="d-block w-100 carousel-img" alt="Slide 4">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\Img5Carrusel.webp" class="d-block w-100 carousel-img" alt="Slide 5">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\Img6Carrusel.webp" class="d-block w-100 carousel-img" alt="Slide 6">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\Img7Carrusel.webp" class="d-block w-100 carousel-img" alt="Slide 7">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img\CDTCarrusel.webp" class="d-block w-100 carousel-img" alt="Slide 8">
+                </div>
+
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </section>
+
+
+    <!--  PRODUCTOS DESTACADOS -->
+    <section class="container text-center py-5">
+        <h2 class="titulo-productos mb-4 ">Productos pensados y diseñados especialmente para ti</h2>
+        <h3 class="mb-4">Para ahorrar, comprar o invertir, contamos con todo lo que necesitas para Ser Feliz.</h3>
+       <section class="container py-5">
+  <div class="row g-4">
+    <!-- Tarjeta Olímpica -->
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Tarjeta-Olimpica-y-Tarjeta-Olimpica-Mastercard-2-768x553.jpg" class="card-img-top" alt="Tarjeta Olímpica">
+        <div class="card-body">
+          <h5 class="card-title ">Tarjeta Olímpica</h5>
+          <p class="card-text">Aquí encontrarás descuentos, promociones y muchos beneficios más para ti: ¡Un mundo lleno de posibilidades!</p>
+          <a href="#" class="btn btn-primary">Conoce más</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gira Más -->
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Gira-Mas-Banco-Serfinanza-1-768x472.jpg" class="card-img-top" alt="Gira Más">
+        <div class="card-body">
+          <h5 class="card-title ">Gira Más</h5>
+          <p class="card-text">Enviar y recibir tus giros nunca fue tan fácil. Disponible en las cajas autorizadas de Olímpica, Droguería La Economía, Farmacia Torres y PSE.</p>
+          <a href="#" class="btn btn-primary">Conoce más</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CliCuenta -->
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2023/02/Clicuenta-piezas-web_Logo-768x768.jpg" class="card-img-top" alt="CliCuenta">
+        <div class="card-body">
+          <h5 class="card-title ">CliCuenta</h5>
+          <p class="card-text">Abre tu cuenta 100% digital y descarga nuestra App Serfinanza Móvil para que puedas manejar tu dinero de forma fácil, ágil y segura desde el celular.</p>
+          <a href="#" class="btn btn-primary">Conoce más</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  Apartado de tarjeta -->
+  <section class="container py-5">
+  <div class="row align-items-center">
+    <!-- Texto -->
+    <div class="col-md-6 text-start">
+      <h2 class=" titulo-personalizado">Compra lo que quieras, cuando quieras</h2>
+      <p class="subtitulo-personalizado">Tenemos la tarjeta con beneficios, promociones y descuentos permanentes. Ideal para que alcances tus metas.</p>
+      <a href="#" class="btn btn-pink">La quiero &gt;</a>
+    </div>
+
+    <!-- Imagen -->
+    <div class="col-md-6 text-center">
+      <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/tarjeta-credito-olimpica-768x564.jpg" alt="Tarjeta Serfinanza" class="img-fluid tarjeta-img">
+    </div>
+  </div>
+</section>
+
+
+<!-- APARTADO DE LA IMAGEN-->
+ <section class="banner-seguridad">
+  <img src="https://bancoserfinanza.com/wp-content/uploads/2024/07/Gato-encerrado_-banner_principal-1911x450px-1-4-1024x241.jpg" alt="Señales de que hay gato encerrado">
+</section>
+
+
+    <!--  SERVICIOS RÁPIDOS / CANALES DE PAGO-->
+   <section class="py-5 canales-pago">
+  <div class="container text-center">
+  
+    <h2 class=" mb-4">En nuestros canales de pago todo es más fácil</h2>
+
+    <!-- Carrusel -->
+    <div id="canalesCarousel" class="carousel slide" data-bs-ride="carousel">
+      <!-- Indicadores -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#canalesCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#canalesCarousel" data-bs-slide-to="1"></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/Tarjeta-Olimpica-Icono-100x100.png" width="60" alt="Icono 1">
+              
+              <p>Paga tus productos en Serfinanza virtual, debitando los recursos desde tu cuenta de ahorros.</p>
+            </div>
+            <div class="col-md-4">
+              <img src="https://bancoserfinanza.com/wp-content/uploads/2019/02/ico-puntos-5pse.png" width="60" alt="Icono 2">
+             
+              <p>Pagos en línea con botón PSE</p>
+            </div>
+            <div class="col-md-4">
+              <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/Entidades-financieras-Franquicia-a-FRancias-Banco-Serfinanza-100x100.png" width="60" alt="Icono 3">
+             
+              <p>Para Tarjeta Olímpica Mastercard en cualquier entidad financiera que reciba pagos de la franquicia</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Corresponsales-Bancarios-Banco-Serfinanza-100x100.png" width="60" alt="Icono 4">
+              
+              <p>Pagos en las Cajas de Olímpica en efectivo o con tarjeta débito</p>
+            </div>
+            <div class="col-md-4">
+              <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/Tarjeta-Olimpica-Icono-100x100.png" width="60" alt="Icono 5">
+              
+              <p>Débito automático a cuentas inscritas de Bancolombia</p>
+            </div>
+            <div class="col-md-4">
+              <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/Oficinas-Puntos-de-Atencion-Banco-Serfinanza-100x100.png" width="60" alt="Icono 6">
+              
+              <p>Oficinas Serfinanza en las cajas en efectivo o cheque</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  SECCIÓN QUIERO SER -->
+<section class="quiero-ser">
+  <img 
+    src="https://bancoserfinanza.com/wp-content/uploads/2019/02/fondo-quieroser-80.jpg" 
+    alt="Fondo Quiero Ser" 
+    class="fondo-quiero-ser">
+
+  <div class="contenido-quiero-ser">
+    <h2>Quiero Ser <span id="texto-cambiando">Emprendedor</span></h2>
+    <div class="linea-roja"></div>
+    <p>
+      Creemos en ti, en tus habilidades y el gran potencial para lograr cada una de las cosas que te propones.
+      Te invitamos a conocer los productos que hemos diseñado para ti.
+    </p>
+    
+    <div class="acciones-quiero-ser">
+      <select id="selector-ser">
+        <option value ="" disabled selected>Elige que quiere Ser</option>
+        <option value="Emprendedor">Emprendedor</option>
+        <option value="Independiente">Propietario</option>
+        <option value="Estudiante">Profesional</option>
+   
+      </select>
+      <button class="btn-quiero-ser">Quiero Ser</button>
+    </div>
+  </div>
+</section>
+
+
+
+<!---APARTADO QUIERO MI CREDITO--->
+
+<section class="container py-5">
+  <div class="row align-items-center">
+    <!-- Imagen de la floristería -->
+    <div class="col-md-6 mb-4 mb-md-0">
+      <img src="https://bancoserfinanza.com/wp-content/uploads/2019/03/img-dama-768x512.jpg" alt="Floristería Serfinanza" class="img-fluid rounded">
+    </div>
+
+    <!-- Texto y botón -->
+    <div class="col-md-6 text-start">
+      <h2 class="titulo-micredito">Puedes llegar tan lejos como quieras</h2>
+         <div class="linea-roja"></div> 
+      <p class="subtitulo-micredito mb-4  text-start">
+        En Serfinanza vibramos con tus metas y nos encantan las personas apasionadas que logran lo que se proponen.
+      </p>
+      <a href="#" class="btn btn-credito mb-4">Quiero mi Crédito</a>
+
+
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU INFORMATIVO HORIZONTAL -->
+<section class="container py-5 text-center info-tabs">
+
+  <!-- Pestañas -->
+  <ul class="nav nav-tabs justify-content-center flex-wrap" id="infoTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="tab1-tab" data-bs-toggle="tab" data-bs-target="#tab1" type="button" role="tab">
+        Oficinas y puntos de información
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab2-tab" data-bs-toggle="tab" data-bs-target="#tab2" type="button" role="tab">
+        Línea de Servicio al Cliente
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab3-tab" data-bs-toggle="tab" data-bs-target="#tab3" type="button" role="tab">
+        Serfinanza Virtual
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab4-tab" data-bs-toggle="tab" data-bs-target="#tab4" type="button" role="tab">
+        Serfinanza Móvil
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab5-tab" data-bs-toggle="tab" data-bs-target="#tab5" type="button" role="tab">
+        890001
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab6-tab" data-bs-toggle="tab" data-bs-target="#tab6" type="button" role="tab">
+        Cajeros Automáticos
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab7-tab" data-bs-toggle="tab" data-bs-target="#tab7" type="button" role="tab">
+        Corresponsal Bancario Olímpica
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab8-tab" data-bs-toggle="tab" data-bs-target="#tab8" type="button" role="tab">
+        Chat Web
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab9-tab" data-bs-toggle="tab" data-bs-target="#tab9" type="button" role="tab">
+        WhatsApp
+      </button>
+    </li>
+  </ul>
+
+  <!-- Contenido de las pestañas -->
+  <div class="tab-content mt-5" id="infoTabsContent">
+
+    <!-- TAB 1 -->
+    <div class="tab-pane fade show active" id="tab1" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Oficinas-Puntos-de-Atencion-Banco-Serfinanza-300x181.png"  class="icono-tap" alt="Icono oficinas">
+        <h3 class="titulo-Menu">Oficinas y Puntos de Información</h3>
+        <p class="texto-tab">Estamos cerca de ti, justo en donde más nos necesitas.</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+    </div>
+
+    <!-- TAB 2 -->
+    <div class="tab-pane fade" id="tab2" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Cales-de-Atencion-al-Cliente-Banco-Serfinanza-241x300.png"  class="icono-tap" alt="Icono línea">
+        <h3 class="titulo-Menu">Línea de Servicio al Cliente</h3>
+        <p class="texto-tab">Recibe atención estés donde estés</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+    </div>
+
+    <!-- TAB 3 -->
+    <div class="tab-pane fade" id="tab3" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Serfinanza-Virtual-Transacciones-300x218.png"  class="icono-tap" alt="Icono virtual">
+        <h3 class="titulo-Menu">Serfinanza Virtual</h3>
+        <p class="texto-tab">Todos nuestros servicios, a un solo click</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+    </div>
+
+    <!-- TAB 4 -->
+    <div class="tab-pane fade" id="tab4" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Serfinanza-Movil-App-Banco-Serfinanza-2-300x300.png" class="icono-tap" alt="Icono móvil">
+        <h3 class="titulo-Menu">Serfinanza Móvil</h3>
+        <p class="texto-tab">El Banco Serfinanza al alcance de tu mano.</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+    </div>
+
+    <!-- TAB 5 -->
+    <div class="tab-pane fade" id="tab5" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Consulta-890099-1-300x294.png"  class="icono-tap" alt="Icono 890001">
+        <h3 class="titulo-Menu">890001</h3>
+        <p class="texto-tab">Consulta al instante toda la información de tus productos Serfinanza</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+    </div>
+
+      <!-- TAB 6 -->
+        <div class="tab-pane fade" id="tab6" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Consulta-890099-1-300x294.png"  class="icono-tap" alt="Icono cajero Automatico">
+        <h3 class="titulo-Menu">Cajeros Automáticos</h3>
+        <p class="texto-tab">Contamos con una amplia red de cajeros en alianza corporativa con Servibanca.</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+        </div>
+      
+       <!-- TAB 7 -->
+        <div class="tab-pane fade" id="tab7" role="tabpanel">
+      <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2022/03/Corresponsales-Bancarios-Banco-Serfinanza-300x300.png"  class="icono-tap" alt="Icono Corresponsal">
+        <h3 class="titulo-Menu">Corresponsal Bancario Olímpica</h3>
+        <p class="texto-tab">Queremos ser tu compañía incondicional.</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+        </div>
+
+        <!-- TAB 8 -->
+          <div class="tab-pane fade" id="tab8" role="tabpanel">
+            <div class="text-center">
+        <img src="https://bancoserfinanza.com/wp-content/uploads/2023/06/Iconografia-de-Contactenos-03-300x255.png" class="icono-tap" alt="Icono Chat Web">
+        <h3 class="titulo-Menu">Chat Web</h3>
+        <p class="texto-tab">Chatea con nosotros </p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+      </div>
+          </div>
+
+          <!-- TAB 9 -->
+          <div class="tab-pane fade" id="tab9" role="tabpanel">
+            <div class="text-center">
+        <img src= "https://bancoserfinanza.com/wp-content/uploads/2023/06/Iconografia-de-Contactenos-02-300x255.png"  class="icono-tap" alt="Icono WhatsApp">
+        <h3 class="titulo-Menu">WhatsApp</h3>
+        <p class="texto-tab">Escríbenos</p>
+        <a href="#" class="btn btn-pink">Ver más</a>
+
+
+    
+
+  
+
+  </div>
+</section>
+
+
+ <!--  VAMOS A CONECTARNOS-->
+   <section class="container py-5 text-center">
+  <h2 class="fw-bold texto-principal mb-5">Vamos a conectarnos</h2>
+     <div class="linea-roja conectarnos"></div> 
+  <div class="row g-4">
+    <!-- Llamar -->
+    <div class="col-md-4">
+      <img src="https://bancoserfinanza.com/wp-content/uploads/2023/06/ICONOGRAFIA_Llamada-100x100.png" alt="Teléfono" width="150" class="mb-3">
+      <h5 class="fw-bold">Comunícate con nosotros</h5>
+      <p>Nuestros asesores te están esperando.</p>
+      <a href="#" class="btn btn-danger">Quiero llamar</a>
+    </div>
+
+    <!-- Visitar -->
+    <div class="col-md-4">
+      <img src="https://bancoserfinanza.com/wp-content/uploads/2019/02/Encuentranos-Oficinas-de-Banco-Serfinanza-150x150.png" alt="Ubicación" width="150" class="mb-3">
+      <h5 class="fw-bold">Visítanos</h5>
+      <p>Aquí estamos siempre para recibirte.</p>
+      <a href="#" class="btn btn-danger">Encuéntranos</a>
+    </div>
+
+    <!-- Chatear -->
+    <div class="col-md-4">
+      <img src="https://bancoserfinanza.com/wp-content/uploads/2023/06/Iconografia-de-Contactenos-03-700x700.png" alt="Chat" width="150" class="mb-3">
+      <h5 class="fw-bold">Chatea con nosotros</h5>
+      <p>Horario de atención: L-V de 8:00am a 5:30pm y sábados hasta las 2:30pm.</p>
+      <a href="#" class="btn btn-danger">Escríbenos</a>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+<footer class="footer-image-container">
+  <img src="img/footer.png" alt="Descripción de tu imagen" class="footer-image">
+</footer>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+<!--Animacion del apaqrtado Quiero SER-->
+        <script>
+  const texto = document.getElementById('texto-cambiando');
+  const opciones = ['Profesional','Emprendedor', 'Propietario'] ;
+  let indice = 0;
+
+  setInterval(() => {
+   texto.style.animation = 'none'; // reinicia la animación
+    void texto.offsetWidth; // truco para que el navegador reinicie la animación
+    indice = (indice + 1) % opciones.length;
+    texto.textContent = opciones[indice];
+    texto.style.animation = 'scrollText 3s infinite';
+  }, 3000);
+</script>
+
+</body>
+
+</html>

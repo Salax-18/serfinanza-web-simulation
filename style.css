@@ -1,0 +1,654 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* --- NAVBAR AZUL SUPERIOR --- */
+.top-nav {
+  background-color: #170C84 !important;
+  height: 45px;
+}
+.top-nav .nav-link {
+  color:#fff !important;
+}
+
+.top-nav .navbar-nav .nav-item {
+  margin-left: 10px;
+}
+
+.puntos-rojos {
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+}
+
+/* Barra de búsqueda */
+.search-form .input-group {
+  width: 250px;
+  height: 30px;
+  
+}
+
+.search-input {
+  border: none;
+  height: 26px; 
+  padding: 2px 10px; 
+  background: #fff;
+  color: #222;
+  font-size: 0.9rem; 
+  outline: none;
+}
+
+.btn-search {
+  width: 30px;
+  height: 26px;
+  border: none;
+  background: #16105f; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-search i {
+  font-size: 12px; 
+}
+
+/* --- NAVBAR PRINCIPAL --- */
+
+.navbar {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Espaciado entre enlaces */
+.navbar-nav .nav-link {
+  padding: 10px 15px;
+  color: #170c84;
+  transition: color 0.3s ease;
+  margin-right: 38px;
+}
+
+
+/* Botón Serfinanza Virtual */
+.btn-danger {
+  background-color: #F83050;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Logo */
+.navbar-brand img {
+  height: 30px;
+  width: 180px;
+  vertical-align: middle;
+  margin-top: 20px;
+}
+
+/* Responsive ajustes */
+@media (max-width: 991px) {
+  .navbar-nav {
+    margin-top: 10px;
+  }  .btn-danger {
+    margin-top: 10px;
+  }
+}
+
+
+
+
+/*CARRUSEL DE TARJETAS*/
+.card img {
+  height: 220px;
+  object-fit: contain;
+}
+
+footer {
+  background-color: #F83050 !important;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/*  Ajuste de las imágenes */
+.carousel-img {
+  height: 500px;           
+  object-fit: contain;     /* mantiene proporciones sin recortar */
+  object-position: center; 
+  background-color: #fff;  
+  padding: 10px 0;        
+}
+
+/*  Flechas visibles */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%); /* blanco */
+  width: 3rem;
+  height: 3rem;
+}
+
+/*  Aumentar el área clickeable de las flechas */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 7%;
+}
+
+/* --- PRODUCTOS DESTACADOS --- */
+
+
+section.container {
+  font-family: 'Poppins', sans-serif; 
+  color: #333; 
+}
+
+/* Título principal */
+.titulo-productos {
+  color: #170c84 !important;
+  font-size: 50px;
+}
+
+/* Subtítulo */
+section h3 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #555;
+}
+
+/* Tarjetas */
+.card-title {
+  font-size: 35px;
+  font-weight: 300;
+  color: #3f444b;
+}
+
+.card-text {
+  font-size: 20px;
+  color: #555;
+}
+
+.btn-outline-danger {
+  border-color: #170c84;
+  color: #170c84;
+  font-weight: 500;
+}
+
+.btn-outline-danger:hover {
+  background-color: #F83050;
+  color: #fff;
+}
+
+/* APARTADO TARJETAS */
+.btn-pink {
+  background-color: #F83050; 
+  color: #fff;
+  border: none;
+  padding: 15px 40px;
+  font-weight: 500;
+  font-size: 18px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+
+}
+
+.btn-pink:hover {
+  background-color: #F83050;
+}
+
+.tarjeta-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.titulo-personalizado {
+  color: #170c84 !important;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.subtitulo-personalizado {
+  font-size: 30px;
+  font-weight: 200;
+  color: #7a7a7a;
+  margin-bottom: 40px;
+}
+
+/*APARTADO SOBRE EL AVISO DE FRAUDE*/
+.banner-seguridad {
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.banner-seguridad img {
+  max-width: 100%;
+  height: auto;
+
+}
+
+
+/* === SECCIÓN CANALES DE PAGO === */
+.canales-pago {
+  width: 100vw;
+  background-color: #f9f9f9;
+  padding: 80px 0;
+  margin-left: calc(-1 * (100vw - 100%) / 2);
+  overflow-x: hidden;
+  text-align: center;
+}
+
+/* Título principal */
+.canales-pago h2 {
+  font-size: 50px;
+  font-weight: 400; /* más liviano */
+  color: #170c84;
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+/* Línea roja bajo el título */
+.canales-pago h2::after {
+  content: "";
+  display: block;
+  width: 130px;
+  height: 2px;
+  background-color: #F83050;
+  margin: 12px auto 0;
+}
+
+/* Íconos */
+.canales-pago img {
+  width: 110px;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+}
+
+.canales-pago img:hover {
+  transform: scale(1.05);
+}
+
+/* Línea roja bajo cada ícono */
+.canales-pago .col-md-4::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 2px;
+  background-color: #F83050;
+  margin: 15px auto 0;
+}
+
+
+/* Descripción */
+.canales-pago p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+/* Espaciado entre columnas */
+.canales-pago .col-md-4 {
+  padding: 30px 10px;
+}
+
+/* Indicadores del carrusel */
+.canales-pago .carousel-indicators {
+  bottom: -40px;
+}
+
+.canales-pago .carousel-indicators button {
+  background-color: #170c84;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 5px;
+  border: none;
+  opacity: 0.4;
+}
+
+.canales-pago .carousel-indicators .active {
+  opacity: 1;
+}
+
+/*  SECCIÓN QUIERO SER */
+.quiero-ser {
+  position: relative;
+  width: 100vw;
+  height: 80vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: #aebcd9;
+  font-family:'Lato', 'Noto Sans', sans-serif;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.fondo-quiero-ser {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+}
+
+.contenido-quiero-ser {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin-right: 5%;
+  text-align: left;
+}
+
+.contenido-quiero-ser h2 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #c7374a; /* rojo corporativo */
+  margin-bottom: 20px;
+}
+
+.contenido-quiero-ser h2 span {
+  color: #51505a; /* azul corporativo */
+}
+
+.contenido-quiero-ser p {
+  color: #444;
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 30px;
+   padding-right: 20px;
+}
+
+.acciones-quiero-ser {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.acciones-quiero-ser select {
+  padding: 16px 50px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.btn-quiero-ser {
+  background-color: #db3654;
+  color: #fff;
+  border: none;
+  padding: 13px 55px;
+  font-weight: 500;
+  font-size: 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-quiero-ser:hover {
+  background-color: #383838;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  .quiero-ser {
+    justify-content: center;
+    text-align: center;
+    height: 70vh;
+  }
+  .contenido-quiero-ser {
+    margin-right: 0;
+  }
+}
+
+/* Animación scroll vertical del texto que cambia */
+#texto-cambiando {
+  display: inline-block;
+  color: #6990de;
+  animation: scrollText 3s infinite;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  15% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  85% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+
+
+
+
+
+/*APARTADO QUIERO MI CREDITO*/
+.btn-credito {
+  background-color: #db3654; /* color oficial de Serfinanza */
+  color: #fff;
+  padding: 12px 40px;
+  font-size: 20px;
+  font-weight: 400;
+  border-radius: 8px;
+  font-family: 'Lato', 'Noto Sans', sans-serif;
+
+}
+
+.icono-servicio {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #f5f5f5;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.icono-servicio:hover {
+  transform: scale(1.1);
+}
+
+.titulo-micredito {
+  color: #170c84 !important;
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-weight: 650;
+}
+
+.subtitulo-micredito {
+  font-size: 28px;
+  font-weight: 200; 
+  color: #7a7a7a;
+  line-height: 1.2; /* más aire entre líneas */
+  margin-bottom: 40px;
+  font-family: 'Lato', 'Noto Sans', sans-serif;
+}
+
+/* Línea roja bajo cada ícono */
+.linea-roja {
+  width:200px;           /* largo de la línea */
+  height: 2px;            /* grosor */
+  background-color: #db3654; /* color institucional rojo */
+  margin: 15px 0 25px;    /* espacio arriba y abajo */
+}
+
+
+/* --- MENÚ INFORMATIVO HORIZONTAL --- */
+.info-tabs {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 40px 20px;
+}
+
+/* Pestañas horizontales */
+.info-tabs .nav-tabs {
+  border: none;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.info-tabs .nav-tabs .nav-link {
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  border-bottom: 3px solid transparent;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+  font-size: 17px;
+  color: #170c84 !important; /* azul institucional */
+}
+
+.info-tabs .nav-tabs .nav-link:hover {
+  color: #db3654 !important; /* rojo hover */
+}
+
+.info-tabs .nav-tabs .nav-link.active {
+  color: #db3654 !important; /* rojo activo */
+  border-bottom: 3px solid #db3654 !important;
+}
+
+/* Contenido de cada tab */
+.info-tabs .tab-content {
+  margin-top: 40px;
+}
+
+.info-tabs .tab-pane .text-center {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Íconos */
+.info-tabs .icono-tap {
+  width: 300px;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 2px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.info-tabs .titulo-Menu {
+  color: #170c84 !important; /* azul institucional */
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.info-tabs .texto-tab {
+  font-size: 18px;
+  color: #555 !important;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Botón */
+.info-tabs .btn-pink {
+  background-color: #db3654 !important;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+
+
+
+
+
+/*APARTADO VAMOS A CONECTARNOS*/
+.texto-principal {
+  font-family: 'Lato', 'Noto Sans', sans-serif;
+  color: #170c84 !important;
+  font-size: 55px;
+  font-weight: 600;
+}
+section h2 {
+  font-size: 28px;
+  color: #db3654;
+}
+
+section h5 {
+  font-size: 18px;
+  color: #004080;
+}
+
+section p {
+  font-size: 15px;
+  color: #555;
+}
+
+.btn-danger {
+  background-color: #db3654;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #db3654;
+}
+.linea-roja.conectarnos {
+  width: 400px;               
+  height: 2px;               
+  background-color: #db3654;  
+  margin: 0 auto 30px auto;  
+}
+
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.footer-image-container {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: hidden;
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+.footer-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: none;
+  object-fit: cover;
+}
